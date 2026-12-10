@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCalc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img style="width: 200px;" src="./image.jpg" alt="">
+
+    <div class="calculator">
+
+        <!-- Calculator Display -->
+        <input type="text" id="current" value="0" readonly>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button onclick="del()" class="clear">AC</button>
+            <button onclick="onedel()" class="backspace">⌫</button>
+            <button onkeydown="del()" onclick="display('%')" class="number">%</button>
+            <button onkeydown="del()" onclick="display('/')" class="operator">÷</button>
+
+            <button onkeydown="del()" onclick="display(7)" class="n">7</button>
+            <button onkeydown="del()" onclick="display(8)" class="number">8</button>
+            <button onkeydown="del()" onclick="display(9)" class="number">9</button>
+            <button onkeydown="del()" onclick="display('*')" class="operator">×</button>
+
+            <button onkeydown="del()" onclick="display(4)" class="number">4</button>
+            <button onkeydown="del()" onclick="display(5)" class="number">5</button>
+            <button onkeydown="del()" onclick="display(6)" class="number">6</button>
+            <button onkeydown="del()" onclick="display('-')" class="operator">-</button>
+
+            <button onkeydown="del()" onclick="display(1)" class="number">1</button>
+            <button onkeydown="del()" onclick="display(2)" class="number">2</button>
+            <button onkeydown="del()" onclick="display(3)" class="number">3</button>
+            <button onkeydown="del()" onclick="display('+')" class="operator">+</button>
+
+            <button onkeydown="del()" onclick="display(0)" class="number zero">0</button>
+            <button onkeydown="del()" onclick="display('.')" class="decimal">.</button>
+            <button  onclick="operation()" class="equal">=</button>
+
+        </div>
+
+    </div>
+
+    <!-- <script src="./script.js"></script> -->
+<script src="./scrip.js"></script>
+
+</body>
+</html>
